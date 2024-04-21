@@ -1,4 +1,4 @@
-# Use Case Details
+
 
 ## Title: User Registration
 **Actor**: User
