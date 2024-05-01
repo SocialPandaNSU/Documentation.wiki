@@ -2,7 +2,7 @@
 **Information Updates/Reminders**<br/>
 **=============================**<br/>
 * The next 6-8 weeks, we are going to work on a project.
-* Everyone should be able to use git, github wiki’s, Trello, Slack.<br/><br/>
+* Everyone should be able to use git, github wiki’s, Trello.<br/><br/>
 **Decisions Needed**<br/>
 **================**<br/>
 * Decision about the programming language that the team will use
