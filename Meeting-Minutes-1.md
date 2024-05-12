@@ -17,6 +17,6 @@ Actions
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Research Coding Standards (Flutter) | RS, SB                         | 08/04/2020 |
-| Research Coding Standards and framework (Golang) | RS, SA                         | 08/04/2020 |
-| Documentation Tool        | MA, SA                         | 08/04/2020 |
+| Research Coding Standards (Flutter) | RS, SB                         | 08/04/2024 |
+| Research Coding Standards and framework (Golang) | RS, SA                         | 08/04/2024 |
+| Documentation Tool        | MA, SA                         | 08/04/2024 |
