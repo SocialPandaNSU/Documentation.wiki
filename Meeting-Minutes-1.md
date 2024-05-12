@@ -1,4 +1,4 @@
-**Date/Location:** 06-Apr-2020, Discord <br/>
+**Date/Location:** 06-Apr-2024, Discord <br/>
 **Start Time:** 7.30pm<br/>
 **End Time:** 8.15pm<br/>
 
