@@ -1,4 +1,4 @@
-**Date/Location:** 06-Apr-2020, Discord <br/><br/>
+**Date/Location:** 06-Apr-2024, Discord <br/><br/>
 **Information Updates/Reminders**<br/>
 **=============================**<br/>
 * The next 6-8 weeks, we are going to work on a project.
